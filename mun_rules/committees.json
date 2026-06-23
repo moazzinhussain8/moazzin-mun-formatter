@@ -1,0 +1,25 @@
+{
+  "UNSC": {
+    "full_name": "United Nations Security Council"
+  },
+
+  "UNHRC": {
+    "full_name": "United Nations Human Rights Council"
+  },
+
+  "UNCSW": {
+    "full_name": "United Nations Commission on the Status of Women"
+  },
+
+  "DISEC": {
+    "full_name": "Disarmament and International Security Committee"
+  },
+
+  "UNICEF": {
+    "full_name": "United Nations Children's Fund"
+  },
+
+  "CRISIS": {
+    "full_name": "Crisis Committee"
+  }
+}
