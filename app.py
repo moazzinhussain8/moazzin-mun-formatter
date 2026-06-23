@@ -13,21 +13,148 @@ from formatter.exporter import (
 # -----------------------------------
 
 st.set_page_config(
-    page_title="MUN Formatter",
+    page_title="Moazzin MUN Formatter",
+    page_icon="🌍",
     layout="wide"
 )
+
+st.markdown("""
+<style>
+
+/* MAIN */
+
+.stApp{
+background:
+linear-gradient(
+180deg,
+#071427,
+#0D2340
+);
+}
+
+/* TITLE */
+
+.main-title{
+font-size:52px;
+font-weight:800;
+
+color:#C9A227;
+
+text-align:center;
+
+margin-bottom:10px;
+}
+
+/* SUBTITLE */
+
+.subtitle{
+
+text-align:center;
+
+color:white;
+
+font-size:18px;
+
+margin-bottom:40px;
+
+}
+
+/* BOX */
+
+[data-testid="stTextArea"]{
+
+border-radius:18px;
+
+border:
+1px solid #C9A227;
+
+}
+
+/* BUTTON */
+
+.stButton button{
+
+width:100%;
+
+height:60px;
+
+font-size:20px;
+
+font-weight:700;
+
+background:#C9A227;
+
+color:#071427;
+
+border-radius:14px;
+
+}
+
+/* SIDEBAR */
+
+section[data-testid="stSidebar"]{
+
+background:#06101F;
+
+}
+
+/* SELECT */
+
+.stSelectbox{
+
+border-radius:12px;
+
+}
+
+</style>
+""",
+unsafe_allow_html=True)
+
+with st.sidebar:
+
+    st.markdown(
+        """
+# ⚜️ Control Center
+
+Version 1.0
+
+Built & Designed by
+
+### Moazzin Hussain
+
+---
+
+### Supported Formats
+
+• Draft Resolution  
+• Joint Public Directive  
+• PNA Bill  
+
+---
+
+Official Conference Formatter
+"""
+    )
 
 # -----------------------------------
 # TITLE
 # -----------------------------------
 
-st.title("🌍 MUN Document Formatter")
+st.markdown(
+"""
+<div class='main-title'>
+🌍 Moazzin MUN Formatter
+</div>
 
-st.caption(
-    "Convert messy MUN text into structured diplomatic documents."
+<div class='subtitle'>
+
+Convert raw delegate text into
+conference-ready diplomatic documents
+
+</div>
+""",
+unsafe_allow_html=True
 )
-
-st.divider()
 
 # -----------------------------------
 # SELECTORS
@@ -122,3 +249,24 @@ if generate:
         file_name=f"{committee}_{document_type}.docx",
         mime="application/vnd.openxmlformats-officedocument.wordprocessingml.document"
     )
+    st.markdown("---")
+
+st.markdown(
+"""
+<div style='
+text-align:center;
+color:#C9A227;
+padding-top:20px;
+padding-bottom:20px;
+'>
+
+Built & Designed by Moazzin Hussain
+
+<br>
+
+Moazzin MUN Formatter • Version 1.0
+
+</div>
+""",
+unsafe_allow_html=True
+)
