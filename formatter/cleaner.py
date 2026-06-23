@@ -1,11 +1,12 @@
 import re
 
-text = text.strip()
 
 def clean_text(text):
 
     if not text:
         return ""
+
+    text = text.strip()
 
     lines = []
 
@@ -20,7 +21,10 @@ def clean_text(text):
 
         line = re.sub(r"[,.]{2,}", ".", line)
 
-        line = line.capitalize()
+        line = (
+            line[0].upper()
+            + line[1:]
+        )
 
         if line[-1] not in ".!?":
             line += "."
