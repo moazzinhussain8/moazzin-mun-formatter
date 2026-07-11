@@ -1,4 +1,4 @@
-# 🌍 Moazzin MUN Formatter
+# 🌍 M MUN Formatter
 
 A **cloud-based Model United Nations (MUN) Document Formatter** that converts messy delegate input into properly structured diplomatic documents in real-time.
 
@@ -190,7 +190,7 @@ This tool is designed for:
 
 ## 👨‍💻 Developer
 
-**Moazzin Hussain**
+**Moazzin Hussain & Muhammad Mujab Bin Muzahar**
 
 - Built entirely as a full-stack Python project
 - Designed for real-time MUN conference usage
